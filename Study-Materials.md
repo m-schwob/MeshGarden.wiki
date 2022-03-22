@@ -12,3 +12,9 @@
 
 ### General
 * [Knowlage Bank](https://docs.google.com/presentation/d/e/2PACX-1vRHvinz4iXoqbxwR6ll7E8aWrpg5eW0Y1jp1N-52LX4LDzKaI41KgcrtGEfnhukV7dPgMpnpTwdadj3/pub?start=false&loop=false&delayms=3000&slide=id.g116856b51f5_0_9)
+
+### Mesh Netwotk
+* [Mesh network with ESP32/8266](https://randomnerdtutorials.com/esp-mesh-esp32-esp8266-painlessmesh/)
+
+### Hardware
+* [ESP8266 datasheet](https://www.espressif.com/sites/default/files/documentation/0a-esp8266ex_datasheet_en.pdf)
