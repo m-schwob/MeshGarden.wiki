@@ -1,0 +1,14 @@
+### Markdown:
+* [GitHub quick markdown guide](https://guides.github.com/features/mastering-markdown/)
+* [Markdown cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
+* [GitHub Docs - Basic writing and formatting syntax](https://docs.github.com/en/free-pro-team@latest/github/writing-on-github/basic-writing-and-formatting-syntax)
+* [Online editor with example](https://stackedit.io/app#
+)
+
+### Git:
+* [Git Notes](https://github.com/orgs/TechnionAVFormula/teams/hardware/discussions/2) discussion
+* [Git brancing toturial](https://learngitbranching.js.org/)
+* [Git commands cheatsheet](https://github.com/TechnionAVFormula/Study/blob/master/atlassian-git-cheatsheet.pdf)
+
+### General
+* [Knowlage Bank](https://docs.google.com/presentation/d/e/2PACX-1vRHvinz4iXoqbxwR6ll7E8aWrpg5eW0Y1jp1N-52LX4LDzKaI41KgcrtGEfnhukV7dPgMpnpTwdadj3/pub?start=false&loop=false&delayms=3000&slide=id.g116856b51f5_0_9)
