@@ -15,6 +15,8 @@
 
 ### Mesh Netwotk
 * [Mesh network with ESP32/8266](https://randomnerdtutorials.com/esp-mesh-esp32-esp8266-painlessmesh/)
+* [painlessMesh](https://gitlab.com/painlessMesh/painlessMesh#:~:text=painlessMesh%20is%20a%20library%20that,network%20is%20structured%20or%20managed.)
+* [ESP-WIFI-MESH](https://www.espressif.com/en/products/sdks/esp-wifi-mesh/overview)
 
 ### Hardware
 * [ESP8266 datasheet](https://www.espressif.com/sites/default/files/documentation/0a-esp8266ex_datasheet_en.pdf)
