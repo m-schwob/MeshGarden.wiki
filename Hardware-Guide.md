@@ -11,10 +11,10 @@
 - Minimum sampling time is 2 second.
 
 ### Measurement parameters:
-| Parameter   | Symbol | units |   Rang   | Resolution |      Accuracy      |
-| ----------- | :----: | :---: | :------: | :--------: | :----------------: |
-| Temperature |   T    |   °C   | -40 - 80 |    0.1     | ±0.5 typ, ±1 max |
-| Humidity    |   RH   |  %RH  | 0 - 99.9 |    0.1     |     ±2 at 25°C     |
+| Parameter   | Symbol | units |   Rang   | Resolution |     Accuracy     |
+| ----------- | :----: | :---: | :------: | :--------: | :--------------: |
+| Temperature |   T    |  °C   | -40 - 80 |    0.1     | ±0.5 typ, ±1 max |
+| Humidity    |   RH   |  %RH  | 0 - 99.9 |    0.1     |    ±2 at 25°C    |
 
 > Note: accuracy may change in different ranges. See [AOSONG datasheet - detailed] for more details. 
 
@@ -44,3 +44,23 @@ There is a "Resume Processing" procedure mention in the [datasheet][AOSONG datas
 
 [AOSONG datasheet - detailed]:https://files.seeedstudio.com/wiki/Grove-Temperature_and_Humidity_Sensor_Pro/res/AM2302-EN.pdf
 [Calibration]: https://www.kandrsmith.org/RJS/Misc/Hygrometers/calib_dht22.html
+
+## Air humidity & temperature sensors compare
+### Required specs
+
+price (digikey)
+robustness
+power (voltage, consumption)
+measurement specs 
+compatibility with esp8266 and esp32
+
+
+
+### comparison 
+| Sensor | Price | T Rang | T Resolution | T Accuracy | RH Rang | RH Resolution | RH Accuracy |
+| ------ | ----- | ------ | ------------ | ---------- | ------- | ------------- | ----------- |
+|        |       |        |              |            |         |               |             |
+
+> T= Temperature [°C], RH = Humidity [%RH]
+
+[DHT22, AM2302, AM2320, AM2321, SHT71, HTU21D, Si7021, BME280](https://www.kandrsmith.org/RJS/Misc/Hygrometers/calib_many.html)

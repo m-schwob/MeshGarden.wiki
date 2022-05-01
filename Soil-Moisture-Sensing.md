@@ -87,6 +87,9 @@ A little a out the scope but may show the potential of soil temperature measurem
 
 
 Staff that I didn't have enough time to go into but may be useful:
+
+[Capacitive Soil Moisture Sensor Calibration with Arduino](https://makersportal.com/blog/2020/5/26/capacitive-soil-moisture-calibration-with-arduino)
+
 [Calibration and Validation of a Low-Cost Capacitive Moisture Sensor to Integrate the Automated Soil Moisture Monitoring System](https://www.mdpi.com/2077-0472/9/7/141/htm)
 
 [Designing Low-Cost Capacitive-Based Soil Moisture Sensor and Smart Monitoring Unit Operated by Solar Cells for Greenhouse Irrigation Management](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8399650/)
